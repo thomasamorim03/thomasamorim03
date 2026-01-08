@@ -7,11 +7,11 @@ São Paulo, Brazil s
 
 ## About Me
 
-I’m a **Senior Data Analyst with 10+ years of experience** helping companies become truly data-driven.  
-Throughout my career, I’ve worked with **Business Intelligence, data modeling, ETL pipelines, and cloud data platforms**, mainly in **healthcare, retail, telecom, and financial services**.
+I’m a Senior Data Analyst with 10+ years of experience helping companies become truly data-driven.  
+Throughout my career, I’ve worked with Business Intelligence, data modeling, ETL pipelines, and cloud data platforms, mainly in healthcare, retail, telecom, and financial services.
 
-I enjoy transforming complex data into **clear insights**, building **robust data models**, and designing **reliable data pipelines** that support decision-making at scale.  
-Currently, I’m deepening my skills in **Data Engineering and modern cloud architectures**, always motivated by solving real business problems with data.
+I enjoy transforming complex data into clear insights, building robust data models, and designing reliable data pipelines that support decision-making at scale.  
+Currently, I’m deepening my skills in Data Engineering and modern cloud architectures, always motivated by solving real business problems with data.
 
 ---
 
@@ -42,6 +42,7 @@ Currently, I’m deepening my skills in **Data Engineering and modern cloud arch
 - Qlik Sense  
 - Amazon QuickSight  
 - Metabase  
+- Looker
 
 ### Programming & Querying
 - Python (Pandas, NumPy, Matplotlib)  
@@ -58,15 +59,15 @@ Currently, I’m deepening my skills in **Data Engineering and modern cloud arch
 
 ---
 
-## 🎯 Current Focus
-- LEarning about Machine Learning and AI
+## Current Focus
+- Learning about Machine Learning and AI
 - Advanced SQL and Python for data pipelines
 - Cloud-native analytics on AWS
 - Scalable data architecture and modeling best practices
 
 ---
 
-## 📜 Certifications
+## Certifications
 - AWS Cloud Practitioner  
 - QlikView Developer  
 - QlikView Designer  
@@ -74,14 +75,14 @@ Currently, I’m deepening my skills in **Data Engineering and modern cloud arch
 
 ---
 
-## 🌍 Languages
+## Languages
 - Portuguese — Native  
 - English — Advanced  
 
 ---
 
-## 📫 Let’s Connect
-- 💼 LinkedIn: https://www.linkedin.com/in/thomasamorim03  
-- 📧 Email: thomasamorim03@gmail.com  
+## Contact
+-  LinkedIn: https://www.linkedin.com/in/thomasamorim03  
+-  Email: thomasamorim03@gmail.com  
 
 
